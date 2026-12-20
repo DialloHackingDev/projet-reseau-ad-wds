@@ -1,0 +1,17 @@
+# Machines virtuelles
+*.vmdk
+*.vmdk.lck
+*.vmx
+*.vmem
+*.vmsd
+*.vmss
+*.nvram
+*.lck/
+*.iso
+*.ova
+*.ovf
+
+# Archives et fichiers temporaires
+*.zip
+*.log
+~$*
